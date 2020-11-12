@@ -2,7 +2,7 @@
 ## Seven Main Areas
 **1 - Sleeping Quarters** - You'll start on the Moon bases sleeping quarters where there are no enemies and you can explore safely.
 
-**2 - Cafeteria** -  A couple enemy encounters, open area to explore.
+**2 - Cafeteria/Recreational** -  A couple enemy encounters, open area to explore.
 
 **3 - Research Lab** - Bigger area split into 4 sections, Each area has several combat encounters and probably mostly Swarmer enemy.
 
