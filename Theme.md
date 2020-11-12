@@ -1,3 +1,4 @@
+November 5th, 2020
 # Summary
 The theme of this map is set in an abandoned moon base that has been overrun by monsters! The player must find a way off the moon to survive.
 
