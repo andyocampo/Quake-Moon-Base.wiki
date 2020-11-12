@@ -10,6 +10,6 @@
 
 **5 - Communications Room** A smaller section of the area that will probably be more of a break area for the player with maybe one or two enemies, but mostly an area to explore.
 
-**6 - Electronics Room* A room with narrow halls that contains a couple of encounters and prepares the player for the final area.
+**6 - Electronics Room** A room with narrow halls that contains a couple of encounters and prepares the player for the final area.
 
 **7 - Moon Crater** The final area will be an open crater on the moon's surface where the player will face all the players Enemies.
