@@ -14,7 +14,7 @@ This is the third area of the map, the Research Lab. The lab will further cement
 ![Moon Garden](https://media.discordapp.net/attachments/345436017261805581/778935532516147210/Moon_Garden.png?width=747&height=701)
 
 This is the fourth area of the map, the Moon Garden. This area contains the first Encounter with the **Heavy** and **Ranged** enemies, the Shambler and the Scrag.
-###Walkthrough
+### Walkthrough
 ***
 ![Garden Walkthrough](https://media.discordapp.net/attachments/345436017261805581/778937786807484426/unknown.png?width=1117&height=701)
 1. The player enters the garden after beating the Research Lab section. Once the player pass through the door, the door is locked.
