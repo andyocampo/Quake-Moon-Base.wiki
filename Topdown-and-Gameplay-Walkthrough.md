@@ -10,7 +10,13 @@ This is the third area of the map, the Research Lab. The lab will further cement
 3. The player will either head to this room after fighting the Enforcers. They can heal up here, and if they don't need the health, then they at least have memory of where it's at.
 4. The player will take care of the Enforcer patrolling in this room and will grab the gold key.
 5. Once the player has obtained the gold key, they unlock the door to proceed to the Moon Garden.
-
+***
 ![Moon Garden](https://media.discordapp.net/attachments/345436017261805581/778935532516147210/Moon_Garden.png?width=747&height=701)
 
-This is 
+This is the fourth area of the map, the Moon Garden. This area contains the first Encounter with the **Heavy** and **Ranged** enemies, the Shambler and the Scrag.
+###Walkthrough
+***
+![Garden Walkthrough](https://media.discordapp.net/attachments/345436017261805581/778937786807484426/unknown.png?width=1117&height=701)
+1. The player enters the garden after beating the Research Lab section. Once the player pass through the door, the door is locked.
+2. On a higher balcony, Scrags watch over the Shambler as it walks slowly back and fourth. The Scrags will notice the player and begin spitting towards them.
+3. Once the Scrags begin attacking, the Shambler notices the player and attacks. Once the player has defeated all the enemies, they leave to the communications room.
