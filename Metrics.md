@@ -41,3 +41,5 @@
 **How long is a long hallway / big room?**
 > Hallway - 480 units, Room - 656 units.
 
+![quake metrics vid](https://media.discordapp.net/attachments/380889734769016832/783212309748252692/unknown.png?width=1246&height=701)
+[Click here to check out a video explaining the metrics of the map!](https://www.youtube.com/watch?v=MvdL76dNnHs)
