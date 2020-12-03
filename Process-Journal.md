@@ -11,3 +11,5 @@ This is where I will post updates on the development of the map!
 [Topdown and Gameplay Walkthroughs](https://github.com/andyocampo/Quake-Moon-Base/wiki/Topdown-and-Gameplay-Walkthrough)
 
 [Metrics](https://github.com/andyocampo/Quake-Moon-Base/wiki/Metrics)
+
+[Greybox](https://github.com/andyocampo/Quake-Moon-Base/wiki/Greybox)
