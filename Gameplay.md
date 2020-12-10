@@ -11,4 +11,4 @@ In this encounter, the player walks in to see a Shambler meddling around in the 
 This is a smaller encounter and only contains three enemies, but I think it's a simple yet effective encounter. It draws the player in by thinking that they are safe because the Enforcers are looking the opposite way, but the Enforcer in the middle can catch the player off guard. I think that hiding the patrolling Enforcer behind a pillar really makes this feel like a safe encounter when in actuality there is a surprise waiting for the player.
 
 [If you want to see a full walkthrough of the map with all encounters, click here.](https://www.youtube.com/watch?v=CwBMdIYhXQE)
-![Thumb](https://media.discordapp.net/attachments/345436017261805581/786653161150349312/quake_thumb.png?width=1246&height=701)
+![Thumb](https://cdn.discordapp.com/attachments/345436017261805581/786656354063745034/unknown.png)
