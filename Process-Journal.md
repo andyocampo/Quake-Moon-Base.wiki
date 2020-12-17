@@ -15,3 +15,5 @@ This is where I will post updates on the development of the map!
 [Greybox](https://github.com/andyocampo/Quake-Moon-Base/wiki/Greybox)
 
 [Gameplay](https://github.com/andyocampo/Quake-Moon-Base/wiki/Gameplay)
+
+[Textures & Lighting](https://github.com/andyocampo/Quake-Moon-Base/wiki/Textures-and-Lighting)
