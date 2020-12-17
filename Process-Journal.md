@@ -16,4 +16,4 @@ This is where I will post updates on the development of the map!
 
 [Gameplay](https://github.com/andyocampo/Quake-Moon-Base/wiki/Gameplay)
 
-[Textures & Lighting](https://github.com/andyocampo/Quake-Moon-Base/wiki/Textures-and-Lighting)
+[Texturing & Lighting](https://github.com/andyocampo/Quake-Moon-Base/wiki/Texturing-and-Lighting)
