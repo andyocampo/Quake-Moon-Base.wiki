@@ -1,4 +1,4 @@
-### December 10, 2020
+### December 10, 2020 - First Playtest
 This week we went ahead and did some playtesting on the first iteration of the map and here's some stuff that I found:
 
 _**Layout - the map included landmarks and good flow; platforming and paths were appropriately designed. I understood where to go next. There was appropriate cover and the layout supported well designed enemy encounters.**_
@@ -20,3 +20,4 @@ _**Engagement - The level is creative, interesting, and or fun. You don't want t
 ![q4](https://media.discordapp.net/attachments/345436017261805581/789379190893314068/unknown.png)
 
 I forgot to make this question a scale of 10 but I'm glad to see that players also felt engaged throughout the level.
+### December 17, 2020 - Second Playtest
