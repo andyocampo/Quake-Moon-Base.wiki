@@ -4,4 +4,4 @@ The Moon Base has finally been finished! This was a very fun project to complete
 
 The Moon Base map is set in 2046, 15 years after humans first set base on the Moon to study lifeforms that were discovered deep in the surface. You wake up to find that everyone of your crewmates has disappeared and all you find left are invaders infiltrating your research.
 
-![[Click here to watch a video walkthrough of the final map!](https://www.youtube.com/watch?v=y0ASfVEHWNg&feature=youtu.be)](https://media.discordapp.net/attachments/781063242042572810/790826319143108638/unknown.png?width=1246&height=701)
+[![Thumbnail](https://media.discordapp.net/attachments/781063242042572810/790826319143108638/unknown.png?width=1246&height=701)](https://www.youtube.com/watch?v=y0ASfVEHWNg&feature=youtu.be "Click here for a final map walkthrough!")
